@@ -9,6 +9,15 @@ const nextConfig: NextConfig = {
       {
         hostname: 'avatar.vercel.sh',
       },
+      {
+        hostname: 's3.amazonaws.com',
+      },
+      {
+        hostname: '*.s3.amazonaws.com',
+      },
+      {
+        hostname: '*.s3.*.amazonaws.com',
+      },
     ],
   },
 };
